@@ -2,7 +2,7 @@
 
 * [🦊 Введение](README.md)
 
-## Тех. часть
+## <i class="fa-sliders-up">:sliders-up:</i> Тех. часть
 
 * [Как играть?](tekh.-chast/kak-igrat.md)
 * [О лаунчерах](tekh.-chast/o-launcherakh.md)
@@ -18,7 +18,7 @@
 * [Запрещённые моды](tekh.-chast/zapreshyonnye-mody.md)
 * [Оптимизация](tekh.-chast/optimizaciya.md)
 
-## О проекте
+## <i class="fa-pickaxe">:pickaxe:</i> О проекте
 
 * [Правила сервера](o-proekte/pravila-servera/README.md)
   * [Ограничения](o-proekte/pravila-servera/ogranicheniya.md)
@@ -47,6 +47,7 @@
   * [Создание моделей](o-proekte/osobennosti/sozdanie-modelei.md)
   * [Пролезание](o-proekte/osobennosti/prolezanie.md)
   * [Вагонетки](o-proekte/osobennosti/vagonetki.md)
+  * [Лисопровод](o-proekte/osobennosti/lisoprovod.md)
 * [Крафты](o-proekte/krafty/README.md)
   * [Палка отладки](o-proekte/krafty/palka-otladki.md)
   * [Лисохваталка](o-proekte/krafty/lisokhvatalka.md)
@@ -67,17 +68,17 @@
   * [Светящийся чернильный мешок](o-proekte/krafty/svetyashiisya-chernilnyi-meshok.md)
   * [Бетон в котле](o-proekte/krafty/beton-v-kotle.md)
 
-## ПОЛЕЗНЫЕ САЙТЫ
+## <i class="fa-globe-pointer">:globe-pointer:</i> ПОЛЕЗНЫЕ САЙТЫ
 
 * [Строительство](poleznye-saity/stroitelstvo/README.md)
   * [Оbjtoschematic](poleznye-saity/stroitelstvo/objtoschematic.md)
 
-## Плагин Brewery
+## <i class="fa-beer-mug">:beer-mug:</i> Плагин Brewery
 
 * [Обучение](plagin-brewery/obuchenie.md)
 * [Рецепты](plagin-brewery/recepty.md)
 
-## История сервера
+## <i class="fa-torii-gate">:torii-gate:</i> История сервера
 
 * [1 сезон](istoriya-servera/1-sezon.md)
 * [2 сезон](istoriya-servera/2-sezon.md)
